@@ -6,6 +6,8 @@ deathbed confession with priorities: romance for the charger,
 panic about the search history.
 Revised: "delete that 2 a.m. search history" beats "clear my
 history" because the hour makes it instantly guilty.
+Checked after running it: 108 characters, inside the 140 cap,
+and the charger line still reads first.
 """
 import os
 
